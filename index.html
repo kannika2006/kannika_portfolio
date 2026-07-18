@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KANNIKAPARAMESWARI S – AI & Data Science Student, Software Engineer, Web Developer portfolio showcasing projects, skills, and certifications." />
+  <meta name="keywords" content="Kannikaparameswari, portfolio, AI, Data Science, web developer, software engineer, Python, machine learning" />
+  <meta name="author" content="KANNIKAPARAMESWARI S" />
+  <title>KANNIKAPARAMESWARI S | AI & Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scroll-progress"></div>
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-code"></i></span>
+        <span class="logo-text">KANNIKAPARAMESWARI S</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" id="nav-certifications">Certifications</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-photo-wrap" data-aos="zoom-in" data-aos-duration="800">
+        <div class="hero-photo-glow"></div>
+        <img src="images/profile.jpeg" alt="KANNIKAPARAMESWARI S profile photo" class="hero-photo" id="hero-photo" />
+        <div class="photo-ring photo-ring-1"></div>
+        <div class="photo-ring photo-ring-2"></div>
+      </div>
+      <div class="hero-text" data-aos="fade-up" data-aos-delay="200">
+        <p class="hero-greeting">👋 Hello, World!</p>
+        <h1 class="hero-name">Hi, I'm <span class="gradient-text">KANNIKAPARAMESWARI S</span></h1>
+        <p class="hero-role">AI &amp; Data Science Student</p>
+        <div class="typing-wrapper">
+          <span class="typing-prefix">I'm a </span>
+          <span class="typed-text" id="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-intro">I am passionate about building modern web applications, solving real-world problems, and continuously learning new technologies.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" id="view-projects-btn"><i class="fas fa-rocket"></i> View Projects</a>
+
+          <a href="#contact" class="btn btn-ghost" id="contact-btn"><i class="fas fa-envelope"></i> Contact Me</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:kannika@email.com" class="social-icon" id="social-email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator">
+      <div class="mouse"><div class="wheel"></div></div>
+      <p>Scroll Down</p>
+    </a>
+  </section>
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Who Am I</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-image-frame">
+            <img src="images/profile.jpeg" alt="Kannikaparameswari S" class="about-image" />
+          </div>
+          <div class="about-badge">
+            <i class="fas fa-graduation-cap"></i>
+            <span>B.Tech IT</span>
+          </div>
+          <div class="about-badge about-badge-2">
+            <i class="fas fa-code"></i>
+            <span>Full Stack</span>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="about-subtitle">AI &amp; Data Science Enthusiast</h3>
+          <p class="about-text">I am an Information Technology undergraduate with a strong interest in <strong>Software Development</strong>, <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>, and <strong>Data Analytics</strong>.</p>
+          <p class="about-text">I enjoy solving real-world problems through technology and continuously improve my programming and technical skills by building practical projects. My goal is to become a <strong>Software Engineer</strong>.</p>
+          <div class="about-stats">
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-card glass-card">
+              <span class="stat-number" data-count="6">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+          <div class="about-info-grid">
+            <div class="info-item"><i class="fas fa-university"></i><span>KGiSL Institute of Technology</span></div>
+            <div class="info-item"><i class="fas fa-calendar-alt"></i><span>2024 – 2028</span></div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>India</span></div>
+            <div class="info-item"><i class="fas fa-briefcase"></i><span>Open to Internships</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- SKILLS -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="skills-group-title"><i class="fas fa-terminal"></i> Programming Languages</h3>
+          <div class="lang-grid">
+            <div class="lang-pill" id="lang-python">
+              <div class="lang-pill-icon lang-icon-python"><i class="fab fa-python"></i></div>
+              <span class="lang-pill-name">Python</span>
+            </div>
+            <div class="lang-pill" id="lang-java">
+              <div class="lang-pill-icon lang-icon-java"><i class="fab fa-java"></i></div>
+              <span class="lang-pill-name">Java</span>
+            </div>
+            <div class="lang-pill" id="lang-c">
+              <div class="lang-pill-icon lang-icon-c"><i class="fas fa-copyright"></i></div>
+              <span class="lang-pill-name">C</span>
+            </div>
+            <div class="lang-pill" id="lang-html">
+              <div class="lang-pill-icon lang-icon-html"><i class="fab fa-html5"></i></div>
+              <span class="lang-pill-name">HTML</span>
+            </div>
+            <div class="lang-pill" id="lang-css">
+              <div class="lang-pill-icon lang-icon-css"><i class="fab fa-css3-alt"></i></div>
+              <span class="lang-pill-name">CSS</span>
+            </div>
+            <div class="lang-pill" id="lang-js">
+              <div class="lang-pill-icon lang-icon-js"><i class="fab fa-js-square"></i></div>
+              <span class="lang-pill-name">JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="skills-group-title"><i class="fas fa-cogs"></i> Technical Skills</h3>
+          <div class="tech-cards">
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-globe"></i></div><span>Web Development</span></div>
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-brain"></i></div><span>Artificial Intelligence</span></div>
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-robot"></i></div><span>Machine Learning</span></div>
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-chart-line"></i></div><span>Data Analysis</span></div>
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-chart-pie"></i></div><span>Data Visualization</span></div>
+            <div class="tech-card glass-card"><div class="tech-icon"><i class="fas fa-puzzle-piece"></i></div><span>Problem Solving</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- PROJECTS -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="100" id="project-matrix">
+          <div class="project-icon-wrap project-icon-blue"><i class="fas fa-calculator"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Matrix Calculator</h3>
+            <p class="project-desc">Matrix operations including addition, subtraction, multiplication, and transpose — built for speed and accuracy with a clean interactive UI.</p>
+            <div class="project-tags">
+              <span class="tag tag-python"><i class="fab fa-python"></i> Python</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="200" id="project-medicine">
+          <div class="project-icon-wrap project-icon-green"><i class="fas fa-pills"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Medicine Reminder App</h3>
+            <p class="project-desc">Reminder application for medicine schedules with push notifications and tracking — helping users manage their health routines effectively.</p>
+            <div class="project-tags">
+              <span class="tag tag-html"><i class="fab fa-html5"></i> HTML</span>
+              <span class="tag tag-css"><i class="fab fa-css3-alt"></i> CSS</span>
+              <span class="tag tag-js"><i class="fab fa-js-square"></i> JS</span>
+              <span class="tag tag-python"><i class="fab fa-python"></i> Python</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card glass-card" data-aos="fade-up" data-aos-delay="300" id="project-eduguard">
+          <div class="project-icon-wrap project-icon-purple"><i class="fas fa-graduation-cap"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Student Dropout Prediction</h3>
+            <p class="project-subtitle">EDU GUARD</p>
+            <p class="project-desc">Machine Learning project to predict student dropout using data analysis — enabling educators to intervene early and support at-risk students.</p>
+            <div class="project-tags">
+              <span class="tag tag-python"><i class="fab fa-python"></i> Python</span>
+              <span class="tag tag-ml"><i class="fas fa-robot"></i> ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="100" id="cert-pyexpo">
+          <div class="cert-ribbon">🏆</div>
+          <div class="cert-icon cert-icon-gold"><i class="fas fa-trophy"></i></div>
+          <div class="cert-body">
+            <h4 class="cert-title">PyExpo Winning Certificate</h4>
+            <p class="cert-issuer"><i class="fas fa-award"></i> Competition Award</p>
+            <span class="cert-badge cert-badge-gold">Winner</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="200" id="cert-oracle">
+          <div class="cert-icon cert-icon-red"><i class="fas fa-database"></i></div>
+          <div class="cert-body">
+            <h4 class="cert-title">Oracle Certified Data Science Professional</h4>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Oracle</p>
+            <span class="cert-badge cert-badge-blue">Professional</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="300" id="cert-infosys-python">
+          <div class="cert-icon cert-icon-green"><i class="fab fa-python"></i></div>
+          <div class="cert-body">
+            <h4 class="cert-title">Python for Data Science</h4>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+            <span class="cert-badge cert-badge-green">Completed</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="400" id="cert-infosys-cloud">
+          <div class="cert-icon cert-icon-blue"><i class="fas fa-cloud"></i></div>
+          <div class="cert-body">
+            <h4 class="cert-title">Introduction to Cloud Computing</h4>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+            <span class="cert-badge cert-badge-blue">Completed</span>
+          </div>
+        </div>
+        <div class="cert-card glass-card" data-aos="flip-left" data-aos-delay="500" id="cert-be10x">
+          <div class="cert-icon cert-icon-purple"><i class="fas fa-robot"></i></div>
+          <div class="cert-body">
+            <h4 class="cert-title">AI Tools Workshop</h4>
+            <p class="cert-issuer"><i class="fas fa-building"></i> Be10X</p>
+            <span class="cert-badge cert-badge-purple">Workshop</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- EDUCATION -->
+  <section id="education" class="section edu-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Academic Journey</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-year">2024 – 2028</div>
+            <h3 class="timeline-degree">B.Tech Information Technology</h3>
+            <h4 class="timeline-school"><i class="fas fa-university"></i> KGiSL Institute of Technology</h4>
+            <p class="timeline-desc">Pursuing a Bachelor of Technology in Information Technology with a focus on Artificial Intelligence, Machine Learning, Data Science, and Software Development.</p>
+            <div class="timeline-tags">
+              <span class="tag">AI/ML</span>
+              <span class="tag">Data Science</span>
+              <span class="tag">Software Dev</span>
+              <span class="tag">Web Dev</span>
+            </div>
+            <span class="timeline-status">Currently Enrolled</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <p class="contact-intro" data-aos="fade-up" data-aos-delay="50">Have a project in mind or want to collaborate? I'd love to hear from you! Let's build something amazing together.</p>
+      <div class="contact-cards-grid" data-aos="fade-up" data-aos-delay="150">
+
+        <a href="tel:6369415634" class="contact-card-v2" id="contact-phone">
+          <div class="contact-card-icon-v2 contact-icon-blue"><i class="fas fa-phone-alt"></i></div>
+          <h5 class="contact-card-title">Phone</h5>
+          <p class="contact-card-detail">6369415634</p>
+        </a>
+        <a href="mailto:kannigasenthil932@gmail.com" class="contact-card-v2" id="contact-email-card">
+          <div class="contact-card-icon-v2 contact-icon-green"><i class="fas fa-envelope"></i></div>
+          <h5 class="contact-card-title">Email</h5>
+          <p class="contact-card-detail">kannigasenthil932@gmail.com</p>
+        </a>
+        <a href="https://github.com/kannika2006" target="_blank" rel="noopener noreferrer" class="contact-card-v2" id="contact-github">
+          <div class="contact-card-icon-v2 contact-icon-dark"><i class="fab fa-github"></i></div>
+          <h5 class="contact-card-title">GitHub</h5>
+        </a>
+        <a href="https://www.linkedin.com/in/kannikaparameswari-senthilkumar-22452632a/" target="_blank" rel="noopener noreferrer" class="contact-card-v2" id="contact-linkedin">
+          <div class="contact-card-icon-v2 contact-icon-linkedin"><i class="fab fa-linkedin-in"></i></div>
+          <h5 class="contact-card-title">LinkedIn</h5>
+        </a>
+
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fas fa-code"></i>
+        <span>KANNIKAPARAMESWARI S</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 KANNIKAPARAMESWARI S. All rights reserved.</p>
+      <p class="footer-made">Made with <span class="heart">❤️</span> using HTML, CSS &amp; JavaScript</p>
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" id="footer-github"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" id="footer-linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:kannika@email.com" aria-label="Email" id="footer-email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
